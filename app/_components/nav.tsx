@@ -1,0 +1,47 @@
+"use client";
+
+import Link from "next/link";
+import { useState } from "react";
+import { downloads, navLinks } from "@/app/_lib/site";
+
+export default function Nav() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <nav className="bg-brand-orange font-semibold text-white">
+      <div className="mx-auto max-w-6xl px-4">
+        <button
+          className="py-3 md:hidden"
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+        >
+          {open ? "✕ Close" : "☰ Menu"}
+        </button>
+
+        <ul className={`${open ? "flex" : "hidden"} flex-col pb-3 md:flex md:flex-row md:gap-6 md:pb-0`}>
+          {navLinks.map((link) => (
+            <li key={link.href}>
+              <Link href={link.href} className="block py-2 hover:text-navy md:py-4" onClick={() => setOpen(false)}>
+                {link.label}
+              </Link>
+            </li>
+          ))}
+          <li>
+            <details className="relative">
+              <summary className="cursor-pointer list-none py-2 hover:text-navy md:py-4">Downloads ▾</summary>
+              <ul className="pl-4 md:absolute md:z-10 md:w-64 md:bg-brand-orange md:p-2 md:shadow-lg">
+                {downloads.map((d) => (
+                  <li key={d.href}>
+                    <a href={d.href} target="_blank" className="block py-2 hover:text-navy md:px-2">
+                      {d.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  );
+}
