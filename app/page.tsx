@@ -17,7 +17,7 @@ export default function Home() {
     <>
       <section className="relative flex min-h-[500px] items-center overflow-hidden bg-navy text-white md:min-h-[700px]">
         <Image src={hero} alt="" fill preload className="object-cover object-[52%_42%]" />
-        <div className="absolute inset-0 bg-navy/60 md:bg-transparent md:bg-linear-to-r md:from-navy md:from-40% md:to-transparent md:to-75%" />
+        <div className="absolute inset-0 bg-navy/60 md:bg-transparent md:bg-linear-to-r md:from-navy/50 md:from-40% md:to-transparent md:to-75%" />
         <div className="relative px-6 py-24 md:px-[10%]">
           <h1 className="mb-4 text-5xl font-bold uppercase md:text-6xl">
             Blue <span className="text-accent">Cellar LLC</span>
