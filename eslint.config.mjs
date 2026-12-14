@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // WordPress export kept locally as a visual reference (gitignored).
+    "wpexport/**",
   ]),
 ]);
 
