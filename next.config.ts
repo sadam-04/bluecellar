@@ -19,7 +19,7 @@ const nextConfig: NextConfig = {
     },
   },
 
-  // basePath: '/bluecellar',
+  basePath: '/bluecellar',
 };
 
 export default nextConfig;
