@@ -1,4 +1,9 @@
 export const email = "info@bluecellarllc.com";
+export const phone = {
+  href: "tel:+17243532926",
+  friendly: "(724) 353-2926",
+};
+export const address = "910 Pittsburgh Road, Butler, PA 16002";
 
 export const navLinks = [
   { label: "Home", href: "/" },

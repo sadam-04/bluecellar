@@ -40,8 +40,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 py-20">
-        <p className="mx-auto mb-12 max-w-2xl text-center text-lg font-semibold leading-relaxed">
+      <section className="mx-auto max-w-6xl px-6 pb-20 pt-14">
+        <p className="mx-auto mb-10 max-w-2xl text-left text-lg font-semibold leading-relaxed">
           Blue Cellar LLC, specializes in offering high-quality engineered parts and essential
           services to the Dairy, Brewery, Industrial, Food and Beverage sectors. We are
           dedicated to delivering modern and effective solutions backed by stellar support

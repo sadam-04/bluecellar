@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import logo from "@/public/images/logo.png";
-import { downloads, email, navLinks } from "@/app/_lib/site";
+import { downloads, email, phone, address, navLinks } from "@/app/_lib/site";
 import Icon from "./icon";
 
 export default function SiteFooter() {
@@ -17,7 +17,7 @@ export default function SiteFooter() {
           <ul className="space-y-2 text-sm font-semibold">
             <li className="flex items-center gap-2">
               <Icon src="/images/icon-location.png" className="size-4" />
-              Pennsylvania, United States
+              {address}
             </li>
             <li className="flex items-center gap-2">
               <Icon src="/images/icon-envelope.png" className="size-4" />
@@ -25,7 +25,7 @@ export default function SiteFooter() {
             </li>
             <li className="flex items-center gap-2">
               <Icon src="/images/icon-phone.png" className="size-4" />
-              <a href="tel:+17243532926" className="hover:text-accent">1-724-353-2926</a>
+              <a href={phone.href} className="hover:text-accent">{phone.friendly}</a>
             </li>
           </ul>
         </div>
