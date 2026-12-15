@@ -42,7 +42,7 @@ export default function Nav({ children }: { children: React.ReactNode }) {
             }`}
           >
             <div className="min-h-0 overflow-hidden md:overflow-visible">
-              <ul className="flex flex-col py-3 md:flex-row md:gap-6 py-0">
+              <ul className="flex flex-col py-3 md:flex-row md:gap-6 md:py-0">
                 {navLinks.map((link) => (
                   <li key={link.href}>
                     <Link href={link.href} className="block py-2 hover:text-navy md:py-4" onClick={() => setOpen(false)}>
