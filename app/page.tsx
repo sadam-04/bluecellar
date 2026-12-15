@@ -57,7 +57,7 @@ export default function Home() {
                 className="h-64 w-full object-cover sm:h-80"
                 sizes="(min-width: 768px) 50vw, 100vw"
               />
-              <h3 className="bg-ocean py-3 text-center text-3xl font-bold text-white">
+              <h3 className="bg-navy py-3 text-center text-3xl font-bold text-white">
                 {sector.title}
               </h3>
             </div>

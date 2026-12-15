@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy: #002143;
+  --color-navy: #262b50;
   --color-ocean: #10487c;
   --color-brand-orange: #e45915;
   --color-rust: #e36409;

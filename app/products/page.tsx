@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Products | Blue Cellar LLC",
 };
 
-const sectionTitle = "mt-16 mb-8 text-center text-3xl font-bold text-ocean";
+const sectionTitle = "mt-16 mb-8 text-center text-3xl font-bold text-navy";
 
 function ProductImage({ image, className = "h-32" }: { image: string; className?: string }) {
   return (
