@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  output: 'export',
   allowedDevOrigins: ['10.1.2.94'],
   cacheComponents: true,
   partialPrefetching: true,
@@ -16,6 +17,8 @@ const nextConfig: NextConfig = {
       },
     },
   },
+
+  // basePath: '/bluecellar',
 };
 
 export default nextConfig;
