@@ -1,9 +1,16 @@
+import { Metadata } from "next";
 import Image from "next/image";
 import hero from "@/public/images/hero.jpg";
 import brewery from "@/public/images/brewery.jpg";
 import industrial from "@/public/images/industrial.jpg";
 import foodAndBeverage from "@/public/images/food-and-beverage.jpg";
 import dairy from "@/public/images/dairy.jpg";
+
+export const metadata: Metadata = {
+  title: "Blue Cellar LLC",
+  description:
+    "High-quality engineered parts and services for the Dairy, Brewery, Industrial, Food and Beverage sectors.",
+};
 
 const sectors = [
   { title: "Brewery", image: brewery },
