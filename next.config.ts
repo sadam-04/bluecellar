@@ -6,9 +6,10 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   output: 'export',
+  images: { unoptimized: true },
   allowedDevOrigins: ['10.1.2.94'],
-  cacheComponents: true,
-  partialPrefetching: true,
+  // cacheComponents: true,
+  // partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
