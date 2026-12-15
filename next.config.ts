@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { basePath } from "./app/_lib/site";
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -19,7 +20,7 @@ const nextConfig: NextConfig = {
     },
   },
 
-  basePath: '/bluecellar',
+  basePath,
 };
 
 export default nextConfig;

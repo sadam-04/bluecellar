@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { basePath } from "@/app/_lib/site";
 import { categories, pumpsAndValves, sanitaryBasics, type List } from "./data";
 
 export const metadata: Metadata = {
@@ -11,7 +12,7 @@ const sectionTitle = "mt-16 mb-8 text-center text-3xl font-bold text-ocean";
 function ProductImage({ image, className = "h-32" }: { image: string; className?: string }) {
   return (
     <div className={`relative ${className}`}>
-      <Image src={`/images/products/${image}`} alt="" fill sizes="300px" className="object-contain" />
+      <Image src={`${basePath}/images/products/${image}`} alt="" fill sizes="300px" className="object-contain" />
     </div>
   );
 }
