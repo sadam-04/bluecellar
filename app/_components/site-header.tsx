@@ -16,7 +16,7 @@ export default function SiteHeader() {
       <div className="bg-navy text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-6 px-4 py-6 sm:justify-between">
           <Link href="/">
-            <Image src={logo} alt="Blue Cellar LLC" className="h-14 w-auto" preload />
+            <Image src={logo} alt="Blue Cellar LLC" className="h-14 w-auto" loading="eager"  />
           </Link>
           <div className="flex flex-wrap justify-center gap-8">
             {contacts.map((c) => (

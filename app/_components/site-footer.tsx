@@ -25,7 +25,7 @@ export default function SiteFooter() {
             </li>
             <li className="flex items-center gap-2">
               <Icon src="/images/icon-phone.png" className="size-4" />
-              <a href="tel:+14126367062" className="hover:text-accent">1-412-636-7062</a>
+              <a href="tel:+17243532926" className="hover:text-accent">1-724-353-2926</a>
             </li>
           </ul>
         </div>
