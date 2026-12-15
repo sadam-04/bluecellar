@@ -60,7 +60,7 @@ export default function Services() {
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service) => (
-          <div key={service.title} className="bg-ocean p-6 text-white shadow-xl">
+          <div key={service.title} className="bg-navy p-6 text-white shadow-xl">
             <Icon src={`/images/services/${service.icon}`} className="size-12 text-accent" />
             <h2 className="mt-5 mb-4 text-2xl font-bold">{service.title}</h2>
             <p className="leading-relaxed">{service.text}</p>
