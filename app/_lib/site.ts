@@ -1,6 +1,4 @@
-// The site is served from a subfolder on GitHub Pages. Next adds this to <Link>s and
-// imported images automatically, but plain string paths into public/ need it too.
-export const basePath = "/bluecellar";
+export const basePath = "";
 
 export const email = "info@bluecellarllc.com";
 export const phone = {
@@ -19,10 +17,10 @@ export const navLinks = [
 export const downloads = [
   {
     label: "Line Card (PDF)",
-    href: `${basePath}/assets/Blue-Cellar-Line-Card.pdf`
+    href: `/assets/Blue-Cellar-Line-Card.pdf`
   },
   {
     label: "Terms & Conditions (PDF)",
-    href: `${basePath}/assets/Blue-Cellar-PO-Terms-Conditions.pdf`,
+    href: `/assets/Blue-Cellar-PO-Terms-Conditions.pdf`,
   },
 ];

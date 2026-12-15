@@ -33,9 +33,14 @@ export default function SiteFooter() {
         <div>
           <h2 className="mb-3 text-lg">Quick Links</h2>
           <ul className="space-y-2 text-sm font-semibold">
-            {[...navLinks, ...downloads].map((link) => (
+            {navLinks.map((link) => (
               <li key={link.href}>
-                <a href={link.href} className="hover:text-accent">{link.label}</a>
+                <Link href={link.href} className="hover:text-accent">{link.label}</Link>
+              </li>
+            ))}
+            {downloads.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} target="_blank" className="hover:text-accent">{link.label}</Link>
               </li>
             ))}
           </ul>

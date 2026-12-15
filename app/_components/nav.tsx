@@ -39,9 +39,9 @@ export default function Nav() {
               <ul className="pl-4 md:absolute md:z-10 md:w-64 md:bg-brand-orange md:p-2 md:shadow-lg">
                 {downloads.map((d) => (
                   <li key={d.href}>
-                    <a href={d.href} target="_blank" className="block py-2 hover:text-navy md:px-2">
+                    <Link href={d.href} target="_blank" className="block py-2 hover:text-navy md:px-2">
                       {d.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
