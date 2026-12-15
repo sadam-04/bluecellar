@@ -34,45 +34,55 @@ export default function Nav({ children }: { children: React.ReactNode }) {
 
       <nav className="bg-brand-orange font-semibold text-white">
         <div className="mx-auto max-w-6xl px-4">
-          <ul className={`${open ? "flex" : "hidden"} flex-col py-3 md:flex md:flex-row md:gap-6 md:py-0`}>
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <Link href={link.href} className="block py-2 hover:text-navy md:py-4" onClick={() => setOpen(false)}>
-                  {link.label}
-                </Link>
-                {link.href === "/contact" && (
-                  <ul className="space-y-2 pb-2 pl-4 text-sm md:hidden">
-                    <li className="flex items-center gap-2">
-                      <Icon src="/images/icon-envelope.png" className="size-4" />
-                      <a href={`mailto:${email}`} className="hover:text-navy">{email}</a>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <Icon src="/images/icon-phone.png" className="size-4" />
-                      <a href={phone.href} className="hover:text-navy">{phone.friendly}</a>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <Icon src="/images/icon-location.png" className="size-4" />
-                      {address}
-                    </li>
-                  </ul>
-                )}
-              </li>
-            ))}
-            <li>
-              <details className="relative">
-                <summary className="cursor-pointer list-none py-2 hover:text-navy md:py-4">Downloads ▾</summary>
-                <ul className="pl-4 md:absolute md:z-10 md:w-64 md:bg-brand-orange md:p-2 md:shadow-lg">
-                  {downloads.map((d) => (
-                    <li key={d.href}>
-                      <Link href={d.href} target="_blank" className="block py-2 hover:text-navy md:px-2">
-                        {d.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            </li>
-          </ul>
+          {/* Animating grid rows 0fr -> 1fr slides the menu to its natural height. `invisible` keeps
+              collapsed links out of the tab order; visibility flips only after the close animation. */}
+          <div
+            className={`grid transition-[grid-template-rows,visibility] duration-150 ease-in-out motion-reduce:transition-none md:visible md:grid-rows-[1fr] md:transition-none ${
+              open ? "grid-rows-[1fr]" : "invisible grid-rows-[0fr]"
+            }`}
+          >
+            <div className="min-h-0 overflow-hidden md:overflow-visible">
+              <ul className="flex flex-col py-3 md:flex-row md:gap-6 py-0">
+                {navLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} className="block py-2 hover:text-navy md:py-4" onClick={() => setOpen(false)}>
+                      {link.label}
+                    </Link>
+                    {link.href === "/contact" && (
+                      <ul className="space-y-2 pb-2 pl-4 text-sm md:hidden">
+                        <li className="flex items-center gap-2">
+                          <Icon src="/images/icon-envelope.png" className="size-4" />
+                          <a href={`mailto:${email}`} className="hover:text-navy">{email}</a>
+                        </li>
+                        <li className="flex items-center gap-2">
+                          <Icon src="/images/icon-phone.png" className="size-4" />
+                          <a href={phone.href} className="hover:text-navy">{phone.friendly}</a>
+                        </li>
+                        <li className="flex items-center gap-2">
+                          <Icon src="/images/icon-location.png" className="size-4" />
+                          {address}
+                        </li>
+                      </ul>
+                    )}
+                  </li>
+                ))}
+                <li>
+                  <details className="relative">
+                    <summary className="cursor-pointer list-none py-2 hover:text-navy md:py-4">Downloads ▾</summary>
+                    <ul className="pl-4 md:absolute md:z-10 md:w-64 md:bg-brand-orange md:p-2 md:shadow-lg">
+                      {downloads.map((d) => (
+                        <li key={d.href}>
+                          <Link href={d.href} target="_blank" className="block py-2 hover:text-navy md:px-2">
+                            {d.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </nav>
     </>
