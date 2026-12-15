@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import logo from "@/public/images/logo.png";
-import { email } from "@/app/_lib/site";
+import { email, phone } from "@/app/_lib/site";
 import Icon from "./icon";
 import Nav from "./nav";
 
 const contacts = [
   { icon: "/images/email-icon.png", title: "Email Us", text: email, href: `mailto:${email}` },
-  { icon: "/images/call-icon.png", title: "Call Us", text: "724-353-2926", href: "tel:+17243532926" },
+  { icon: "/images/call-icon.png", title: "Call Us", text: phone.friendly, href: phone.href },
 ];
 
 export default function SiteHeader() {
