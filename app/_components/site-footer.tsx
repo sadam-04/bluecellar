@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import logo from "@/public/images/logo.png";
-import { downloads, email, phone, address, navLinks } from "@/app/_lib/site";
+import { downloads, email, phone, address, navLinks, productPages } from "@/app/_lib/site";
 import Icon from "./icon";
 
 export default function SiteFooter() {
@@ -34,6 +34,11 @@ export default function SiteFooter() {
           <h2 className="mb-3 text-lg">Quick Links</h2>
           <ul className="space-y-2 text-sm font-semibold">
             {navLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="hover:text-accent">{link.label}</Link>
+              </li>
+            ))}
+            {productPages.slice(1).map((link) => (
               <li key={link.href}>
                 <Link href={link.href} className="hover:text-accent">{link.label}</Link>
               </li>
