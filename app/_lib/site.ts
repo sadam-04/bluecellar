@@ -14,6 +14,13 @@ export const navLinks = [
   { label: "Contact", href: "/contact" },
 ];
 
+// Sub-pages shown under "Products" in the menu (like the Downloads menu).
+export const productPages = [
+  { label: "Conveyor Belting", href: "/products/conveyor-belting" },
+  { label: "Sanitary Tubing", href: "/products/sanitary-tubing" },
+  { label: "All Products", href: "/products" },
+];
+
 export const downloads = [
   {
     label: "Line Card (PDF)",

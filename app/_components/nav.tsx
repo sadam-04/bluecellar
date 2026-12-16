@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { address, downloads, email, navLinks, phone } from "@/app/_lib/site";
+import { address, downloads, email, navLinks, phone, productPages } from "@/app/_lib/site";
 import Icon from "./icon";
 
 // Renders the navy top bar (children + mobile menu button) and the orange link bar,
@@ -45,9 +45,31 @@ export default function Nav({ children }: { children: React.ReactNode }) {
               <ul className="flex flex-col py-3 md:flex-row md:gap-6 md:py-0">
                 {navLinks.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="block py-2 hover:text-navy md:py-4" onClick={() => setOpen(false)}>
-                      {link.label}
-                    </Link>
+                    {link.href === "/products" ? (
+                      <details className="relative">
+                        <summary className="cursor-pointer list-none py-2 hover:text-navy md:py-4">{link.label} ▾</summary>
+                        <ul className="pl-4 md:absolute md:z-10 md:w-64 md:bg-brand-orange md:p-2 md:shadow-lg">
+                          {productPages.map((page) => (
+                            <li key={page.href}>
+                              <Link
+                                href={page.href}
+                                className="block py-2 hover:text-navy md:px-2"
+                                onClick={(e) => {
+                                  setOpen(false);
+                                  e.currentTarget.closest("details")?.removeAttribute("open");
+                                }}
+                              >
+                                {page.label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    ) : (
+                      <Link href={link.href} className="block py-2 hover:text-navy md:py-4" onClick={() => setOpen(false)}>
+                        {link.label}
+                      </Link>
+                    )}
                     {link.href === "/contact" && (
                       <ul className="space-y-2 pb-2 pl-4 text-sm md:hidden">
                         <li className="flex items-center gap-2">
