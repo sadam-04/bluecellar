@@ -18,7 +18,7 @@ export const navLinks = [
 export const productPages = [
   { label: "All Products", href: "/products" },
   { label: "Conveyor Belting", href: "/products/conveyor-belting" },
-  { label: "Stainless Steel Tubing", href: "/products/stainless-steel-tubing" },
+  { label: "Sanitary Tubing", href: "/products/sanitary-tubing" },
 ];
 
 export const downloads = [
