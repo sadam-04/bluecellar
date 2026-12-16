@@ -59,7 +59,7 @@ const belting = [
 const caseStudies = [
   {
     image: plySeparation,
-    alt: "Conveyor belt showing ply separation, where the cover has pulled away from the fabric underneath",
+    alt: "Conveyor belt with a cracked top cover peeled away from the fabric ply underneath, showing ply separation",
     tag: "Ply separation",
     where: "Precision manufacturer · Western PA",
     title: "Belt kept separating. The cause was the cutting oil.",
