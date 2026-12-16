@@ -16,9 +16,9 @@ export const navLinks = [
 
 // Sub-pages shown under "Products" in the menu (like the Downloads menu).
 export const productPages = [
-  { label: "All Products", href: "/products" },
   { label: "Conveyor Belting", href: "/products/conveyor-belting" },
   { label: "Sanitary Tubing", href: "/products/sanitary-tubing" },
+  { label: "All Products", href: "/products" },
 ];
 
 export const downloads = [

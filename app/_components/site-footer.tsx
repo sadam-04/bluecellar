@@ -38,7 +38,7 @@ export default function SiteFooter() {
                 <Link href={link.href} className="hover:text-accent">{link.label}</Link>
               </li>
             ))}
-            {productPages.slice(1).map((link) => (
+            {productPages.filter((p) => p.href !== "/products").map((link) => (
               <li key={link.href}>
                 <Link href={link.href} className="hover:text-accent">{link.label}</Link>
               </li>

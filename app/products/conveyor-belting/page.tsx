@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { phone } from "@/app/_lib/site";
+import { email, phone } from "@/app/_lib/site";
 import ContactCta from "../_components/contact-cta";
-import beltInstalled from "@/public/images/products/belting/food-grade-belt-installed.jpg";
-import beltPlyWear from "@/public/images/products/belting/belt-ply-wear.jpg";
+import beltInstalled from "@/public/images/products/belting/food-grade-incline-conveyor-belt-install.jpg";
+import splicing from "@/public/images/products/belting/on-site-belt-splicing-vulcanizing-press.jpg";
+import plySeparation from "@/public/images/products/belting/belt-ply-separation.jpg";
+import tornBelt from "@/public/images/products/belting/torn-food-grade-belt-top-cover.jpg";
 
 export const metadata: Metadata = {
-  title: "Conveyor Belting | Blue Cellar LLC",
+  title: "Food-Grade & Monolithic Conveyor Belts | Western PA",
   description:
-    "Lightweight and food-grade conveyor belting for plants in the Greater Pittsburgh area. Free belt visit: we measure, diagnose, quote, and install.",
+    "Free on-site belt visit: we find why your conveyor belt keeps failing and quote a fix. Guaranteed fit. Serving plants within 60 miles of Pittsburgh. 724-353-2926.",
 };
 
 const sectionTitle = "mb-3 text-3xl font-bold text-navy md:text-4xl";
@@ -23,10 +25,10 @@ const stats = [
 ];
 
 const failureCauses = [
-  { title: "Wrong material for the product", text: "Oils, fats, and cutting fluids break down the wrong cover and separate the plies." },
-  { title: "Measured close, not exact", text: "A little off is enough to stop it tracking or splicing right." },
+  { title: "Wrong material for the product", text: "Oils, fats, machining oil, or other fluids can cause ply separation or damage the belt cover, causing premature belt failure." },
+  { title: "Measured close, not exact", text: "Too long, and you run out of take-up. Too short, and it won't go on. We measure so it fits the first time." },
   { title: "Missed details", text: "V-guides, cleats, sidewalls, end treatment, and pulley diameter." },
-  { title: "1-ply vs. 2-ply mix-ups", text: "Wrong construction for the load and the pulleys." },
+  { title: "Wrong carcass, wrong cover", text: "The wrong ply count or side-to-side stiffness, and the belt stretches or won't track. The wrong cover breaks down under your product. Either way, it fails early." },
 ];
 
 const steps = [
@@ -37,43 +39,87 @@ const steps = [
 ];
 
 const installOptions = [
-  { title: "On-site vulcanizing", text: "Endless splices on lightweight belts, done on your line by our crew." },
+  { title: "On-site vulcanizing", text: "Standard vulcanized splices on lightweight belts, plus monolithic belts made endless with our splicing press. All done on your line by our crew." },
   { title: "Laced belt installs", text: "Any belt that uses mechanical lacing, installed and tracked." },
-  { title: "Supply only", text: "For plants with their own vulcanizer or lacing tools. Built to spec, ready for your team." },
+  { title: "Supply only", text: "For plants with their own vulcanizer or lacing tools. Built to spec, ready for on-site installation." },
 ];
 
 const belting = [
-  { title: "Food-grade PVC & polyurethane", text: "Bakery, snack, dairy, meat, and prepared foods, including oil- and fat-resistant covers." },
+  { title: "Food-grade PVC, polyurethane, and polyolefin", text: "Bakery, snack, dairy, meat, and prepared foods. Smooth, textured, and grip tops, including oil- and fat-resistant covers." },
+  { title: "Package-handling belting", text: "Slider-bed, roller-bed, and live roller belts for warehouses and DCs, including fire-retardant and longitudinal-ridge tops." },
   { title: "Plastic modular belting", text: "Washdown-friendly and repairable by the module." },
-  { title: "Package-handling belting", text: "Slider-bed and roller-bed belts for warehouses and DCs." },
-  { title: "Cleats, sidewalls & V-guides", text: "Fabricated to match your incline, product, and tracking." },
+  { title: "Mesh, woven & felt belts", text: "For drying, cooling, and handling hot or delicate parts, like glass and aluminum extrusions." },
   {
     title: "Monolithic & edge-sealed belts",
-    text: "No exposed fabric, so frayed threads and fabric pieces can't separate from the belt and end up in your product. Sealed edges also clean far better than a standard belt with open edges, where moisture and debris wick into the fabric. A strong fit for oily, wet, or high-sanitation lines.",
+    text: "No exposed fabric, so frayed threads and fabric pieces can't separate from the belt and end up in your product. Sealed edges also clean far better than a standard belt with open edges, where moisture and debris wick into the fabric. A strong fit for oily, wet, or high-sanitation lines. We can make them endless on your line.",
   },
-  { title: "Timing belts", text: "For indexing and positioning conveyors." },
+  { title: "Urethane timing belts", text: "For indexing and positioning conveyors, with cleats or backings added as needed." },
 ];
 
 const caseStudies = [
   {
+    image: plySeparation,
+    alt: "Conveyor belt showing ply separation, where the cover has pulled away from the fabric underneath",
+    tag: "Ply separation",
     where: "Precision manufacturer · Western PA",
     title: "Belt kept separating. The cause was the cutting oil.",
     text: "Their previous supplier shipped a belt with the wrong dimensions, then charged to fix it. We picked up the old belt the next day, checked the oil's safety data sheet, and quoted a direct cross plus two options that stop the ply separation: a monolithic belt and an edge-sealed belt.",
   },
   {
+    image: tornBelt,
+    alt: "White food-grade conveyor belt with a torn top cover exposing the fabric ply, circled for replacement",
+    tag: "Morning: torn belt, line down",
     where: "Specialty food plant · Pittsburgh area",
     title: "Belt tore in the morning. New belt running by 5 p.m.",
-    text: "We measured, built, and installed the replacement the same day. Their spec is on file, so the next one is a phone call.",
+    text: "They had a spare on the shelf, so we installed it the same day they called. Then we measured and spec'd a replacement, which now sits on their shelf for the next emergency.",
   },
 ];
 
 const faqs = [
   { q: "Do you charge for the visit?", a: "No. Measuring, diagnosing, and quoting a belt is free. Installation and other technician work is quoted separately." },
-  { q: "Can I buy a replacement belt somewhere other than the OEM?", a: "Yes. Send us the part number or the old belt and we'll quote a direct cross built to your machine's spec, often for less." },
+  { q: "Can I buy a replacement belt somewhere other than the OEM?", a: "Yes. Send us the part number or the old belt, and we'll quote a direct cross built to your machine's spec, often for less. Sometimes we'll need to visit to take measurements and see how the belt runs in your application. That visit is free." },
   { q: "How much does a replacement conveyor belt cost?", a: "It depends on size, material, and fabrication. You get a firm quote after we measure." },
   { q: "How fast can I get a belt?", a: "We confirm lead time with your quote. For a down line, call us: we've done same-day replacements." },
-  { q: "What's the difference between a 1-ply and 2-ply belt?", a: "Ply is the number of fabric layers inside the belt. More plies add strength and stiffness but need larger pulleys. We check your pulleys and load before recommending one." },
+  { q: "What's the difference between a 1-ply and 2-ply belt?", a: "Ply is the number of fabric layers inside the belt. The right construction depends on your belt width, pulleys, load, and application. We check all of it before recommending one." },
   { q: "Which belt is right for oily or fatty products?", a: "Standard covers swell and plies separate around oils and fats. We spec an oil-resistant, monolithic, or edge-sealed belt based on what you run and how you clean." },
+  {
+    q: "What's a monolithic conveyor belt, and does my line need one?",
+    a: "A monolithic belt is one solid thermoplastic material with no fabric inside. There's nothing to fray into your product and nothing for moisture to wick into, so it cleans faster and lasts longer on wet, oily, and high-sanitation lines like meat, poultry, and dairy. For many dry applications, a standard fabric belt is still the better value. We'll tell you which fits your line, and we can make monolithic belts endless on site.",
+  },
+];
+
+// Structured data for search engines (LocalBusiness, Service, FAQPage), per the developer spec.
+const area = "Within 60 miles of Pittsburgh, PA";
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: "Blue Cellar LLC",
+    url: "https://bluecellarllc.com",
+    telephone: "+1-724-353-2926",
+    email,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "910 Pittsburgh Road",
+      addressLocality: "Butler",
+      addressRegion: "PA",
+      postalCode: "16002",
+      addressCountry: "US",
+    },
+    areaServed: area,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Conveyor belt measurement, fabrication, and installation",
+    provider: { "@type": "LocalBusiness", name: "Blue Cellar LLC" },
+    areaServed: area,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  },
 ];
 
 function ShieldCheck() {
@@ -88,6 +134,8 @@ function ShieldCheck() {
 export default function ConveyorBelting() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+
       {/* Hero */}
       <section className="bg-navy text-white">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-20">
@@ -109,13 +157,18 @@ export default function ConveyorBelting() {
               We measure it, we own it. Guaranteed fit.
             </p>
           </div>
-          <Image
-            src={beltInstalled}
-            alt="White food-grade conveyor belt installed on a production line"
-            className="aspect-[4/3] w-full object-cover shadow-xl"
-            sizes="(min-width: 768px) 50vw, 100vw"
-            loading="eager"
-          />
+          <figure>
+            <Image
+              src={beltInstalled}
+              alt="Newly installed white food-grade belt on a stainless incline conveyor in a chocolate plant, installed by Blue Cellar"
+              className="aspect-[4/3] w-full border-b-4 border-brand-orange object-cover shadow-xl"
+              sizes="(min-width: 768px) 50vw, 100vw"
+              loading="eager"
+            />
+            <figcaption className="mt-2 text-sm text-white/70">
+              New white food-grade belt, installed on an incline conveyor at a chocolate plant.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -133,19 +186,13 @@ export default function ConveyorBelting() {
 
       {/* Why belts fail */}
       <section className="bg-gray-50">
-        <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-2">
+        <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-[2fr_3fr]">
           <div>
             <h2 className={sectionTitle}>Why replacement belts fail early</h2>
             <p className={lead}>
               Most belts that keep failing were ordered from a tape measure and a part number. Matching the old
               belt just buys the same problem again. We find the cause first.
             </p>
-            <Image
-              src={beltPlyWear}
-              alt="Conveyor belt with ply separation and wear"
-              className="mt-6 aspect-[3/2] w-full object-cover shadow-lg"
-              sizes="(min-width: 768px) 50vw, 100vw"
-            />
           </div>
           <div className="grid content-start gap-4 sm:grid-cols-2">
             {failureCauses.map((c) => (
@@ -177,6 +224,28 @@ export default function ConveyorBelting() {
             We&apos;ll quote a direct cross to the OEM belt, plus any upgrade that fixes a failure you&apos;ve
             been living with.
           </p>
+          <div className="mb-6 border-t border-white/20 pt-5">
+            <p className="mb-3 text-sm font-bold uppercase tracking-widest text-accent">
+              Real example: package distribution center
+            </p>
+            <div className="mb-3 grid grid-cols-2 gap-4">
+              <div>
+                <p className="text-sm text-white/70">Savings per belt</p>
+                <p className="font-heading text-3xl font-bold">35%</p>
+              </div>
+              <div>
+                <p className="text-sm text-white/70">Lead time</p>
+                <p className="font-heading text-3xl font-bold">
+                  <span className="text-lg text-white/50 line-through">12 weeks</span> 3–5 days
+                </p>
+              </div>
+            </div>
+            <p className="leading-relaxed text-white/90">
+              A fire-retardant package belt with longitudinal ridges, shipped from Europe by the OEM. It runs over
+              a 3/4&quot; pulley with a biased, laced splice, so we had our fabricator add the tooling to crimp that
+              lace. Same belt, for less, in days instead of months.
+            </p>
+          </div>
           <ContactCta subject="OEM belt cross quote" emailLabel="Get an OEM cross quote" />
         </div>
       </section>
@@ -222,19 +291,36 @@ export default function ConveyorBelting() {
           We&apos;ll deliver it built to spec and ready to go. The visit and the advice are free either way;
           installation is quoted separately.
         </p>
-        <div className="grid gap-6 md:grid-cols-3">
-          {installOptions.map((o) => (
-            <div key={o.title} className="bg-navy p-6 text-white shadow-xl">
-              <h3 className="mb-3 text-2xl font-bold text-accent">{o.title}</h3>
-              <p className="leading-relaxed">{o.text}</p>
-            </div>
-          ))}
+        <div className="grid items-start gap-8 md:grid-cols-2">
+          <figure>
+            <Image
+              src={splicing}
+              alt="Blue Cellar crew splicing a blue food-grade conveyor belt with a portable vulcanizing press inside a customer's plant"
+              className="aspect-[4/3] w-full border-t-4 border-brand-orange object-cover shadow-xl"
+              sizes="(min-width: 768px) 50vw, 100vw"
+            />
+            <figcaption className="mt-2 border-l-4 border-navy pl-3 text-sm text-navy/70">
+              Splicing a food-grade belt on site. Our crew brings the press to your line.
+            </figcaption>
+          </figure>
+          <div className="grid gap-6">
+            {installOptions.map((o) => (
+              <div key={o.title} className="bg-navy p-6 text-white shadow-xl">
+                <h3 className="mb-3 text-2xl font-bold text-accent">{o.title}</h3>
+                <p className="leading-relaxed">{o.text}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* Belting we supply */}
       <section className="mx-auto max-w-6xl px-6 py-8">
-        <h2 className={`${sectionTitle} mb-8`}>Belting we supply</h2>
+        <h2 className={sectionTitle}>Belting we supply</h2>
+        <p className={`${lead} mb-8`}>
+          We source from leading North American belting fabricators with hundreds of specs in stock, so many belts
+          can be built and shipped in days, not weeks.
+        </p>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {belting.map((b) => (
             <div key={b.title} className={card}>
@@ -242,6 +328,13 @@ export default function ConveyorBelting() {
               <p className="text-navy/70">{b.text}</p>
             </div>
           ))}
+          <div className={`${card} border-t-4 border-t-brand-orange sm:col-span-2 lg:col-span-3`}>
+            <h3 className="mb-2 text-xl font-bold text-navy">Fabricated to fit your conveyor</h3>
+            <p className="text-navy/70">
+              Cleats, sidewalls, V-guides, perforations, and profiles, built to match your incline, product, and
+              tracking. Delivered endless or laced.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -252,6 +345,12 @@ export default function ConveyorBelting() {
         <div className="grid gap-6 md:grid-cols-2">
           {caseStudies.map((c) => (
             <div key={c.title} className={`${card} border-t-4 border-t-brand-orange`}>
+              <div className="relative mb-4">
+                <Image src={c.image} alt={c.alt} className="aspect-[3/2] w-full object-cover" sizes="(min-width: 768px) 50vw, 100vw" />
+                <span className="absolute bottom-0 left-0 bg-navy px-3 py-1 font-heading text-sm uppercase tracking-wider text-white">
+                  {c.tag}
+                </span>
+              </div>
               <p className="mb-2 text-sm font-bold uppercase tracking-widest text-rust">{c.where}</p>
               <h3 className="mb-3 text-2xl font-bold text-navy">{c.title}</h3>
               <p className="leading-relaxed text-navy/80">{c.text}</p>
