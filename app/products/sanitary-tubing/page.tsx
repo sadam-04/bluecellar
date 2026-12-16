@@ -63,7 +63,7 @@ const moreTubing = [
 const steps = [
   { title: "Tell us what you need", text: "Size, grade, finish, footage, and when you need it. Not sure? Send a photo of what's there now." },
   { title: "Get a firm quote", text: "Tubing and fittings on one quote, marked in stock or to order." },
-  { title: "Pick up or delivery", text: "Pick it up in Butler, and we'll help you load. Just tell us when you're coming. Or we'll bring it to your plant, shop, or job site for a fee based on location." },
+  { title: "Pick up or delivery", text: "Call ahead for same-day pickup of stocked sizes, and we'll help you load. Or get next-day delivery to your plant, shop, or job site, for a fee based on location." },
   { title: "Need it welded?", text: "We can handle the sanitary welding too. It's quoted separately." },
 ];
 
@@ -150,13 +150,14 @@ export default function SanitaryTubing() {
               Sanitary stainless tubing · Greater Pittsburgh
             </p>
             <h1 className="text-4xl font-bold uppercase md:text-5xl">
-              Sanitary tubing, <span className="text-accent">on the shelf in Butler.</span>
+              Sanitary tubing: <span className="text-accent">in stock, ready for pickup or delivery</span>
             </h1>
             <p className="text-lg leading-relaxed text-white/90">
-              We stock 2&quot;, 3&quot;, and 4&quot; polished 304 stainless, ready for pickup or delivery. Need another
-              size, grade, or finish? Tell us what the job calls for, and we&apos;ll get it.
+              Same-day pickup in Butler when you call ahead. Next-day delivery on 2&quot;, 3&quot;, and 4&quot; polished
+              304 within 60 miles of Pittsburgh. Under 5 days on sizes we don&apos;t stock, unless it needs cutting
+              or fabrication.
             </p>
-            <ContactCta subject={quoteSubject} emailLabel="Get a tubing quote" />
+            <ContactCta subject={quoteSubject} emailLabel="Get a tubing quote" phoneLabel="Need it now?" />
           </div>
           <figure>
             <Image

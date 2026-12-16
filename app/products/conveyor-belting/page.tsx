@@ -144,14 +144,14 @@ export default function ConveyorBelting() {
               Lightweight &amp; food-grade conveyor belting · Greater Pittsburgh
             </p>
             <h1 className="text-4xl font-bold uppercase md:text-5xl">
-              Show us your problem belt. <span className="text-accent">We&apos;ll make sure it stays fixed.</span>
+              Got a problem belt? <span className="text-accent">We&apos;ll fix it and guarantee the fit.</span>
             </h1>
             <p className="text-lg leading-relaxed text-white/90">
               The one that won&apos;t track, keeps failing early, or your team has fought for years. We come to
               your line, find out why it&apos;s failing, quote a direct replacement, and show you what other
               options can improve your conveyor&apos;s performance. Your spec stays on file for every reorder.
             </p>
-            <ContactCta subject={visitSubject} emailLabel="Book a free belt visit" />
+            <ContactCta subject={visitSubject} emailLabel="Book a free belt visit" phoneLabel="Line down?" />
             <p className="inline-flex items-center gap-2 border border-white/30 px-4 py-2 font-semibold">
               <ShieldCheck />
               We measure it, we own it. Guaranteed fit.
