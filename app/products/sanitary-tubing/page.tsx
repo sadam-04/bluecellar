@@ -144,7 +144,7 @@ export default function SanitaryTubing() {
 
       {/* Hero */}
       <section className="bg-navy text-white">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-20">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-10 md:grid-cols-2 md:py-20">
           <div className="space-y-5">
             <p className="text-sm font-bold uppercase tracking-widest text-accent">
               Sanitary stainless tubing · Greater Pittsburgh
